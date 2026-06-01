@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sun Empire Restaurant Hosur - Book Tables, Pre-order foods, Order home delivery. Explore Andhra Chicken Pepper fry, Crab Soup, and Fresh Pulpy Juices.">
+  <title>Madurai vilas Dhaba and Family restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Solar Glow Background Particles -->
+  <div class="solar-bg">
+    <div class="solar-glow"></div>
+    <div class="solar-glow"></div>
+  </div>
+
+  <!-- Main App Wrapper -->
+  <div class="app-container">
+    
+    <!-- Top Header -->
+    <header>
+      <div class="header-content">
+        <div class="logo-section">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="12" y1="1" x2="12" y2="3"/>
+              <line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/>
+              <line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <h1 style="display:flex; align-items:center; gap:6px;">Madurai vilas Dhaba and Family restaurant <span style="font-size:0.75rem; background:#FF5722; color:#fff; padding:2px 6px; border-radius:4px; font-weight:600;">சம்பயர்</span></h1>
+            <span>Krishnagiri By-Pass, Hosur • <a href="tel:09500009614" style="color:var(--accent); text-decoration:none; font-weight:600;">095000 09614</a></span>
+          </div>
+        </div>
+
+        <!-- Desktop Navigation Header Links -->
+        <nav class="nav-tabs">
+          <a href="#" class="tab-link active" data-tab="menu">Order Menu</a>
+          <a href="#" class="tab-link" data-tab="seating">Reserve Seating</a>
+          <a href="#" class="tab-link" data-tab="delivery">Home Delivery</a>
+          <a href="#" class="tab-link" data-tab="status">Order Tracker</a>
+          <a href="#" class="tab-link" data-tab="about">About Us</a>
+        </nav>
+
+        <div class="header-actions">
+          <!-- <span class="women-owned-badge">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM12 12v9M9 17h6"/></svg>
+            Women-Owned
+          </span> -->
+        </div>
+      </div>
+    </header>
+
+    <!-- Tab 1: Menu ordering dashboard -->
+    <main id="menu-tab" class="tab-content active">
+      
+      <!-- Restaurant Banner -->
+      <section class="hero-section">
+        <div class="hero-card">
+          <div class="hero-content-left">
+            <div class="hero-badge-row">
+              <span style="background: rgba(255,87,34,0.1); border:1px solid rgba(255,87,34,0.2); color:var(--primary-light); padding:2px 8px; border-radius:4px; font-size:0.72rem; font-weight:600; text-transform:uppercase;">Non Vegetarian Restaurant</span>
+            </div>
+            <h2 class="hero-title">Madurai vilas Dhaba and Family restaurant</h2>
+            <div class="hero-stats">
+              <span class="rating">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                3.8
+              </span>
+              <span>(635 Google reviews)</span>
+              <div class="dot"></div>
+              <span>₹200–400 per person</span>
+              <div class="dot"></div>
+              <span style="color:var(--veg-color); font-weight:600;">Open 11 AM - 11 PM</span>
+            </div>
+            <p style="font-size:0.82rem; color:var(--text-gray); margin-top: 10px; line-height: 1.4;">
+              Located near Abinaya Textiles at KTR Towers, Krishnagiri Bypass Road, Hosur. Enjoy delicious authentic Andhra pepper chicken, seafood, soups, and milkshakes.
+            </p>
+          </div>
+
+          <div style="display:flex; flex-direction:column; justify-content:center; gap:0.5rem;">
+            <button class="cart-action-btn" onclick="switchTab('seating')">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+              Reserve Dine-in Seat
+            </button>
+            <button class="cart-action-btn" style="background:rgba(255,255,255,0.03); color:var(--text-white); border:1px solid var(--border);" onclick="switchTab('delivery')">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Order Delivery to Home
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Search & Filters -->
+      <section class="search-filter-sticky">
+        <div class="search-wrapper">
+          <input type="text" id="search-input" class="search-input" placeholder="Search Crab Soup, Pepper Chicken, Garlic Prawns...">
+          <div class="search-icon-svg">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+          <div class="filter-pills-row">
+            <button class="filter-pill" data-filter="veg">Veg Only</button>
+            <button class="filter-pill" data-filter="nonveg">Non-Veg</button>
+            <button class="filter-pill" data-filter="special">Chef Special</button>
+            <button class="filter-pill" data-filter="in-stock">In Stock Only</button>
+          </div>
+          
+          <button class="scan-menu-button" style="width:auto;" onclick="openScanViewer()">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5V4.5z"/></svg>
+            View Printed Menu Card Scans
+          </button>
+        </div>
+      </section>
+
+      <!-- Categories Navigation -->
+      <section class="categories-container">
+        <div class="categories-scroller" id="category-tabs">
+          <!-- Populated by JavaScript -->
+        </div>
+      </section>
+
+      <!-- Menu Grid Split Screen -->
+      <div class="menu-layout-split">
+        <section class="menu-section">
+          <div class="menu-grid" id="menu-grid">
+            <!-- Populated by JavaScript -->
+          </div>
+        </section>
+
+        <!-- Desktop Sidebar Cart -->
+        <aside class="desktop-cart-sidebar">
+          <div class="desktop-cart-title">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            Selected Order Summary
+          </div>
+          <div class="desktop-cart-items" id="desktop-cart-items">
+            <!-- Sidebar items -->
+          </div>
+          <div style="border-top:1px solid var(--border); padding-top:1rem; margin-top:auto;">
+            <div class="cart-total-row">
+              <span>Bill Total:</span>
+              <span style="color:var(--accent);">₹<span id="desktop-cart-total">0</span></span>
+            </div>
+            
+            <div style="display:flex; flex-direction:column; gap:0.5rem; margin-top:0.75rem;">
+              <button class="cart-action-btn" onclick="switchTab('seating')">
+                Book Table & Dine-in Meal
+              </button>
+              <button class="cart-action-btn" style="background:rgba(255,255,255,0.03); border:1px solid var(--border); color:var(--text-white);" onclick="switchTab('delivery')">
+                Deliver Meal to My Home
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+    </main>
+
+    <!-- Tab 2: Seating map table reservation screen -->
+    <main id="seating-tab" class="tab-content">
+      <section class="seating-section">
+        
+        <div class="seating-header">
+          <h2 style="font-size:1.65rem; font-weight:800; color:var(--text-white);">Dine-in Table Seating Map</h2>
+          <p>Book your preferred table seat in advance. Pre-ordered meals are served instantly upon arrival.</p>
+        </div>
+
+        <!-- Reservation details fields -->
+        <div class="reservation-form-grid">
+          <div class="form-group">
+            <label for="res-date">Select Date</label>
+            <input type="date" id="res-date">
+          </div>
+          <div class="form-group">
+            <label for="res-time">Select Time Slot</label>
+            <select id="res-time">
+              <option value="12:00 PM">12:00 PM (Lunch)</option>
+              <option value="01:30 PM" selected>01:30 PM (Lunch)</option>
+              <option value="03:00 PM">03:00 PM (Lunch)</option>
+              <option value="07:00 PM">07:00 PM (Dinner)</option>
+              <option value="08:30 PM">08:30 PM (Dinner)</option>
+              <option value="10:00 PM">10:00 PM (Dinner)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="res-guests">Number of Guests</label>
+            <select id="res-guests">
+              <option value="2" selected>2 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8">8 Guests</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Map Legends -->
+        <div class="legend-row">
+          <div class="legend-item">
+            <div class="legend-color available"></div>
+            <span>Available</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-color selected"></div>
+            <span>Selected</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-color booked"></div>
+            <span>Booked / Reserved</span>
+          </div>
+        </div>
+
+        <!-- Interactive Layout Grid -->
+        <div class="restaurant-map-container">
+          <div class="seating-grid" id="seating-grid">
+            <!-- Loaded dynamically by app.js -->
+          </div>
+          <div class="map-entrance-label">Restaurant Main Entrance</div>
+        </div>
+
+        <!-- Summary Widget -->
+        <div class="res-summary-widget" id="res-summary-widget">
+          <!-- Updated dynamically -->
+        </div>
+
+      </section>
+    </main>
+
+    <!-- Tab 3: Home delivery address screen -->
+    <main id="delivery-tab" class="tab-content">
+      <section class="delivery-section">
+        
+        <div style="text-align:center; margin-bottom:2rem;">
+          <h2 style="font-size:1.65rem; font-weight:800;">Home Delivery Service</h2>
+          <p style="font-size:0.85rem; color:var(--text-gray); margin-top:4px;">We deliver freshly prepared foods hot to your doorstep inside Hosur.</p>
+        </div>
+
+        <div class="delivery-card">
+          <h3 style="font-size:1.1rem; font-weight:700; border-bottom:1px solid var(--border); padding-bottom:0.75rem; margin-bottom:1.25rem;">
+            Delivery Details
+          </h3>
+          
+          <form id="delivery-form" style="display:flex; flex-direction:column; gap:1rem;">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+              <div class="form-group">
+                <label for="del-name">Your Full Name</label>
+                <input type="text" id="del-name" placeholder="E.g. Rahul Kumar" required>
+              </div>
+              <div class="form-group">
+                <label for="del-phone">Phone Number</label>
+                <input type="tel" id="del-phone" placeholder="E.g. 9876543210" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="del-address">Delivery Address (Within Hosur)</label>
+              <input type="text" id="del-address" placeholder="Flat No, Building, Street, Area Name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="del-notes">Driver Delivery Notes (Optional)</label>
+              <input type="text" id="del-notes" placeholder="E.g. Ring doorbell, leave at gate">
+            </div>
+
+            <div style="background:rgba(255,255,255,0.02); border:1px solid var(--border); padding:1rem; border-radius:8px; margin-top:0.5rem;">
+              <h4 style="font-size:0.85rem; text-transform:uppercase; color:var(--primary); margin-bottom:8px;">Payment Gateway Mode:</h4>
+              <div style="display:flex; gap:1.5rem; font-size:0.85rem;">
+                <label style="display:flex; align-items:center; gap:6px; cursor:pointer;">
+                  <input type="radio" name="payment" value="cod" checked style="accent-color:var(--primary);"> Cash on Delivery (COD)
+                </label>
+                <label style="display:flex; align-items:center; gap:6px; cursor:pointer;">
+                  <input type="radio" name="payment" value="upi" style="accent-color:var(--primary);"> UPI Pay (GPay / PhonePe)
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="cart-action-btn" style="margin-top:0.75rem;">
+              Confirm Delivery Order
+            </button>
+          </form>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- Tab 4: Live Order Status Tracking screen -->
+    <main id="status-tab" class="tab-content">
+      <section class="status-section">
+        
+        <div style="text-align:center; margin-bottom:2rem;">
+          <h2 style="font-size:1.65rem; font-weight:800;">Real-time Order Status</h2>
+          <p style="font-size:0.85rem; color:var(--text-gray); margin-top:4px;">Watch the real-time preparation and delivery pipeline of your foods.</p>
+        </div>
+
+        <!-- View 1: Active Order Tracker -->
+        <div id="tracker-active-view" class="tracking-card" style="display:none;">
+          <div class="tracking-header">
+            <div>
+              <span style="font-size:0.75rem; color:var(--text-muted); text-transform:uppercase;">Order Identification</span>
+              <h3 style="font-size:1.15rem; font-weight:800; color:var(--primary);" id="tracker-order-id">DEL8402</h3>
+            </div>
+            <div style="text-align:right;">
+              <span style="font-size:0.75rem; color:var(--text-muted); text-transform:uppercase;">Estimated Time</span>
+              <h3 style="font-size:1.15rem; font-weight:800; color:var(--accent);">~ 20 Mins</h3>
+            </div>
+          </div>
+
+          <div id="tracker-details" style="font-size:0.85rem; color:var(--text-gray); margin-bottom:1.5rem; line-height:1.45;">
+            <!-- Address details -->
+          </div>
+
+          <!-- Vertical Timeline Tracker -->
+          <div class="tracker-timeline">
+            <div class="tracker-fill-bar" id="tracker-fill-bar"></div>
+            
+            <div class="tracker-step" id="step-1">
+              <div class="tracker-dot"></div>
+              <div class="tracker-step-title">Order Confirmed</div>
+              <div class="tracker-step-desc">Sun Empire Restaurant has accepted your order.</div>
+            </div>
+            
+            <div class="tracker-step" id="step-2">
+              <div class="tracker-dot"></div>
+              <div class="tracker-step-title">Kitchen Preparing</div>
+              <div class="tracker-step-desc">Our kitchen chefs are cooking your fresh hot meal.</div>
+            </div>
+            
+            <div class="tracker-step" id="step-3">
+              <div class="tracker-dot"></div>
+              <div class="tracker-step-title">Out for Delivery / Ready</div>
+              <div class="tracker-step-desc">Our delivery driver is heading to your address in Hosur.</div>
+            </div>
+            
+            <div class="tracker-step" id="step-4">
+              <div class="tracker-dot"></div>
+              <div class="tracker-step-title">Arrived / Served</div>
+              <div class="tracker-step-desc">Meal has arrived at your address or served on your reserved seat!</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 2: No Active Order Placeholder -->
+        <div id="tracker-empty-view" class="tracking-card" style="text-align:center; padding:3rem;">
+          <span style="font-size:3rem; display:block; margin-bottom:1rem;">🛵</span>
+          <h3>No active orders to track</h3>
+          <p style="font-size:0.85rem; color:var(--text-gray); margin-top:0.25rem; max-width:400px; margin-left:auto; margin-right:auto;">
+            You do not have any active delivery orders or seat reservations right now. Choose foods from the menu to start!
+          </p>
+          <button class="cart-action-btn" style="width:auto; padding:10px 24px; margin-top:1.5rem;" onclick="switchTab('menu')">
+            Explore Menu & Order
+          </button>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- Tab 5: About Us screen -->
+    <main id="about-tab" class="tab-content">
+      <section style="max-width: 800px; margin: 1.5rem auto; padding: 0 1.5rem 6rem 1.5rem; display:flex; flex-direction:column; gap:1.5rem;">
+        
+        <div style="text-align:center; margin-bottom:1rem;">
+          <h2 style="font-size:1.65rem; font-weight:800;">About Madurai vilas Dhaba and Family restaurant</h2>
+          <p style="font-size:0.85rem; color:var(--text-gray); margin-top:4px;">Krishnagiri Bypass Road, Hosur</p>
+        </div>
+
+        <div class="delivery-card">
+          <h3 style="font-size:1.1rem; font-weight:700; border-bottom:1px solid var(--border); padding-bottom:0.75rem; margin-bottom:1rem; display:flex; align-items:center; gap:8px; color:var(--primary-light);">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Our Culinary Legacy
+          </h3>
+          <p style="font-size:0.88rem; color:var(--text-gray); line-height:1.5; margin-bottom:1rem;">
+            Welcome to <strong>Madurai vilas Dhaba and Family restaurant</strong>, a premier non-vegetarian dining landmark in Hosur. We are committed to serving flavor-packed, authentic delicacies cooked with fresh hand-ground spices and local ingredients.
+          </p>
+          <p style="font-size:0.88rem; color:var(--text-gray); line-height:1.5;">
+            <!-- As a proud <strong>women-owned business</strong>, we prioritize culinary excellence, hygiene, and delightful guest experiences. Whether you are dining in, stopping by our takeaway counter, or ordering delivery to your home in Hosur, we are delighted to serve you. -->
+          </p>
+        </div>
+
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:1rem;">
+          <div class="delivery-card" style="padding:1.25rem;">
+            <h4 style="font-size:0.95rem; font-weight:700; margin-bottom:0.5rem; color:var(--accent); display:flex; align-items:center; gap:6px;">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Operating Hours
+            </h4>
+            <p style="font-size:0.82rem; color:var(--text-gray); line-height:1.4;">
+              Open Daily: <strong>11:00 AM - 11:00 PM</strong>
+            </p>
+          </div>
+          
+          <div class="delivery-card" style="padding:1.25rem;">
+            <h4 style="font-size:0.95rem; font-weight:700; margin-bottom:0.5rem; color:var(--accent); display:flex; align-items:center; gap:6px;">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Quick Contact
+            </h4>
+            <p style="font-size:0.82rem; color:var(--text-gray); line-height:1.4;">
+              Mobile: <strong><a href="tel:09500009614" style="color:var(--accent); text-decoration:none;">095000 09614</a></strong><br>
+              Landline: <strong>080 4041 4141</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="delivery-card">
+          <h4 style="font-size:0.95rem; font-weight:700; margin-bottom:0.5rem; color:var(--primary-light); display:flex; align-items:center; gap:6px;">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+            Our Location
+          </h4>
+          <p style="font-size:0.85rem; color:var(--text-gray); line-height:1.4; margin-bottom:0.75rem;">
+            KTR Towers, Krishnagiri By-Pass Road, Near Abinaya Textiles, Hosur, Tamil Nadu 635109
+          </p>
+          <a href="tel:09500009614" class="cart-action-btn" style="text-decoration:none; display:inline-flex; width:auto; padding:8px 20px;">
+            Call to Place Order: 095000 09614
+          </a>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- Floating Mobile Bottom Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+      <div class="cart-header" id="cart-drawer-header">
+        <div class="cart-header-title">
+          <div class="cart-icon-wrapper">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <span class="cart-badge" id="cart-count">0</span>
+          </div>
+          <span>Dine-in / Delivery Cart</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="font-weight:600; font-size:1.05rem; color:var(--accent);">₹<span id="cart-total-mobile">0</span></span>
+          <svg class="cart-toggle-indicator" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+        </div>
+      </div>
+      <div class="cart-items-list" id="cart-items-list">
+        <!-- Cart list populated dynamically -->
+      </div>
+      <div class="cart-total-row">
+        <span>Cart Subtotal:</span>
+        <span class="cart-total-price">₹<span id="cart-total-price">0</span></span>
+      </div>
+      
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.5rem; margin-top:0.25rem;">
+        <button class="cart-action-btn" onclick="switchTab('seating')">
+          Reserve Seats
+        </button>
+        <button class="cart-action-btn" style="background:#FFA000; color:var(--bg-dark);" onclick="switchTab('delivery')">
+          Order for Home
+        </button>
+      </div>
+    </div>
+
+    <!-- Floating Bottom Navigation for Mobile Devices -->
+    <nav class="bottom-nav">
+      <div class="bottom-nav-item active tab-link" data-tab="menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+        <span>Menu</span>
+      </div>
+      <div class="bottom-nav-item tab-link" data-tab="seating">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+        <span>Reserve</span>
+      </div>
+      <div class="bottom-nav-item tab-link" data-tab="delivery">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <span>Delivery</span>
+      </div>
+      <div class="bottom-nav-item tab-link" data-tab="status">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        <span>Tracker</span>
+      </div>
+      <div class="bottom-nav-item tab-link" data-tab="about">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <span>About</span>
+      </div>
+    </nav>
+
+    <!-- Premium Brand Footer -->
+    <footer style="background: #08080a; border-top:1px solid var(--border); padding: 2.5rem 1.5rem; margin-top: auto; position:relative; z-index: 10;">
+      <div style="max-width: 1200px; margin: 0 auto; display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:2rem;">
+        
+        <!-- Column 1: Info -->
+        <div>
+          <h4 style="font-weight:700; font-size:1.1rem; color:var(--text-white); margin-bottom:0.75rem; display:flex; align-items:center; gap:6px;">
+            <span style="color:var(--primary);">☀️</span>Madurai vilas Dhaba and Family restaurant
+          </h4>
+          <p style="font-size:0.82rem; color:var(--text-gray); line-height:1.45; margin-bottom:0.75rem;">
+            Proudly serving fresh, delicious non-vegetarian cuisines and refreshing mocktails. A premium dining landmark in Hosur.
+          </p>
+          <span class="women-owned-badge" style="width:fit-content;">Women-Owned Business</span>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div>
+          <h4 style="font-weight:700; font-size:0.95rem; color:var(--text-white); margin-bottom:0.75rem;">Explore Portal</h4>
+          <ul style="list-style:none; font-size:0.82rem; display:flex; flex-direction:column; gap:8px;">
+            <li><a href="#" onclick="switchTab('menu'); return false;" style="color:var(--text-gray); text-decoration:none; transition:var(--transition-fast);" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-gray)'">Order Fresh Menu</a></li>
+            <li><a href="#" onclick="switchTab('seating'); return false;" style="color:var(--text-gray); text-decoration:none; transition:var(--transition-fast);" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-gray)'">Book Seating Layout</a></li>
+            <li><a href="#" onclick="switchTab('delivery'); return false;" style="color:var(--text-gray); text-decoration:none; transition:var(--transition-fast);" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-gray)'">Home Delivery Service</a></li>
+            <li><a href="#" onclick="switchTab('status'); return false;" style="color:var(--text-gray); text-decoration:none; transition:var(--transition-fast);" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-gray)'">Live Order Status Tracker</a></li>
+            <li><a href="#" onclick="switchTab('about'); return false;" style="color:var(--text-gray); text-decoration:none; transition:var(--transition-fast);" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-gray)'">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact details -->
+        <div>
+          <h4 style="font-weight:700; font-size:0.95rem; color:var(--text-white); margin-bottom:0.75rem;">Contact & Address</h4>
+          <div style="font-size:0.82rem; color:var(--text-gray); display:flex; flex-direction:column; gap:8px;">
+            <div style="display:flex; align-items:flex-start; gap:8px;">
+              <span style="color:var(--primary); font-size:0.9rem;">📍</span>
+              <span>KTR Towers, Krishnagiri By-Pass Road, Near Abinaya Textiles, Hosur, Tamil Nadu 635109</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span style="color:var(--primary); font-size:0.9rem;">📞</span>
+              <a href="tel:09500009614" style="color:var(--accent); text-decoration:none; font-weight:600;">095000 09614</a>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span style="color:var(--primary); font-size:0.9rem;">⏰</span>
+              <span>Daily: 11:00 AM - 11:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright row -->
+      <div style="max-width: 1200px; margin: 1.5rem auto 0 auto; border-top:1px solid var(--border); padding-top:1rem; text-align:center; font-size:0.75rem; color:var(--text-muted);">
+        &copy; 2026 Sun Empire Restaurant. All Rights Reserved. Designed for premium digital dining.
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Modal Dialog Backdrops -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div id="modal-container" style="width:100%; display:flex; justify-content:center; padding:1rem;">
+      <!-- Dialog container loaded dynamically -->
+    </div>
+  </div>
+
+  <!-- Core Script link -->
+  <script src="app.js"></script>
+</body>
+</html>
